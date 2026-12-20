@@ -1,0 +1,16 @@
+{
+  "name": "cutelink-christmas-newyear-maker",
+  "version": "1.0.0",
+  "description": "CuteLink Christmas & New Year Maker — interactive 6-page festive cards with scratch cards, UPI QR unlock with admin approval and private share links.",
+  "main": "server/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node scripts/api-test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "UNLICENSED"
+}

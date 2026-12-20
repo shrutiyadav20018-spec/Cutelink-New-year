@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <title>CuteLink — template demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@500;700&family=Fredoka:wght@400;500;600;700&family=Great+Vibes&family=Pacifico&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Sacramento&display=swap" />
+  <link rel="stylesheet" href="/css/card.css" />
+  <style>html, body { margin: 0; height: 100%; background: #111; overflow: hidden; } #card { position: fixed; inset: 0; height: 100dvh; }</style>
+</head>
+<body>
+  <main id="card"></main>
+  <script type="module">
+    // Public sample: /demo.html?t=<template-id>  (sample names, suggested text, no user data)
+    import { mountCard } from '/js/card-runtime.js';
+    import { TEMPLATES, getTemplate } from '/js/templates.js';
+    const q = new URLSearchParams(location.search);
+    const tpl = getTemplate(q.get('t')) || TEMPLATES[0];
+    window.__card = mountCard(document.getElementById('card'),
+      { template_id: tpl.id, receiver_name: q.get('to') || 'Riya', sender_name: q.get('from') || 'Aarav', content: {}, music: tpl.music },
+      { mode: 'live', opening: q.get('cover') !== '0' });
+  </script>
+</body>
+</html>

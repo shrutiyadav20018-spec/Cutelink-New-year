@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#1a0f2e" />
+  <title>A surprise for you 🎁</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@500;700&family=Fredoka:wght@400;500;600;700&family=Great+Vibes&family=Pacifico&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Sacramento&display=swap" />
+  <link rel="stylesheet" href="/css/card.css" />
+  <style>
+    html, body { margin: 0; height: 100%; background: #12091f; overflow: hidden; }
+    #card { position: fixed; inset: 0; height: 100dvh; }
+    .viewer-loading, .viewer-error { position: fixed; inset: 0; display: grid; place-content: center; text-align: center; gap: 10px; color: #fff; font-family: Poppins, system-ui, sans-serif; padding: 24px;
+      background: radial-gradient(circle at 50% 0%, #4b1263, #12091f 70%); }
+    .viewer-loading .gift { font-size: 64px; animation: pop 1.2s ease-in-out infinite; }
+    @keyframes pop { 50% { transform: scale(1.12) rotate(-6deg); } }
+    .viewer-error .big { font-size: 64px; } .viewer-error h1 { margin: 6px 0 0; font-size: 1.5rem; } .viewer-error p { opacity: .75; margin: 0 0 12px; }
+    .viewer-cta, .made-with a { color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 99px; background: linear-gradient(135deg, #ff568b, #873bff); font-weight: 600; font-size: .85rem; justify-self: center; }
+    .made-with { display: flex; justify-content: center; padding: 0 0 26px; position: relative; z-index: 3; }
+    .made-with a { font-family: Poppins, sans-serif; font-size: .75rem; font-weight: 500; opacity: .9; }
+  </style>
+</head>
+<body>
+  <main id="card">
+    <div class="viewer-loading" role="status"><div class="gift">🎁</div><p>Unwrapping your surprise…</p></div>
+  </main>
+  <noscript><p style="color:#fff;text-align:center;padding:40px;font-family:sans-serif">Please enable JavaScript to open your card.</p></noscript>
+  <script type="module" src="/js/viewer.js"></script>
+</body>
+</html>
